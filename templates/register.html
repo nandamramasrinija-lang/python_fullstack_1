@@ -23,26 +23,26 @@
     </header>
     <main>
         <h2>Student Registration</h2>
-        <form>
+        <form id=""registerForm"></form>
             <label>Full Name</label>
-            <input type="text" placeholder="Enter Your Name"><br><br>
+            <input type="text" placeholder="Enter Your Name" id="name"><br><br>
             <label>Email</label>
-            <input type="email" placeholder="Enter Your Email"><br><br>
+            <input type="email" placeholder="Enter Your Email" id="email"><br><br>
             <label>Pasword</label>
             <input type="password" placeholder="Enter Your Pasword" id="password"><br><br>
             <label>Date of Birth</label>
-            <input type="date"><br><br>
+            <input type="date" id="date"><br><br>
             <label>Gender</label>
-            <input type="radio" name="gender" value="female">Female
-            <input type="radio" name="gender" value="Male">Male
+            <input type="radio" name="gender" value="female" id="female">Female
+            <input type="radio" name="gender" value="Male" id="male">Male
             <label>Select Course</label>
             <select>
-                <option>Python FullStack</option>
-                <option>Java FullStack</option>
-                <option>Data Science</option>
+                <option value="Python">Python FullStack</option>
+                <option value="Java">Java FullStack</option>
+                <option value="datascience">Data Science</option>
             </select>
             <br><br>
-            <button type="Submit">Register</button> 
+            <button type="Submit" value="register">Register</button> 
         </form>
     </main>
     <footer>
